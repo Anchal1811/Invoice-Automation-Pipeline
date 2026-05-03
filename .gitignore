@@ -1,0 +1,16 @@
+# Security: Never upload your secrets
+.env
+
+# Data: Keep your local database out of GitHub
+invoices.db
+
+# Python: Ignore temporary/junk files
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# OS specific
+.DS_Store
+Thumbs.db

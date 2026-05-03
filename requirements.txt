@@ -1,0 +1,14 @@
+# Image Processing
+opencv-python
+pytesseract
+numpy
+
+# Environment & Utilities
+python-dotenv
+
+# Web API (for your api/ folder)
+fastapi
+uvicorn
+
+# Testing
+pytest
